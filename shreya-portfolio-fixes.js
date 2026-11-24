@@ -2,8 +2,6 @@
    Load with <script src="portfolio-updates.js" defer></script> just before </body>. */
 (() => {
   'use strict';
-  const phone = '+916361233293';
-  const whatsapp = 'https://wa.me/916361233293';
   const linkedin = 'https://www.linkedin.com/in/shreya-satyanarayan-bhat-b6762931a/';
   const css = `
     html,body{max-width:100%;overflow-x:clip}
@@ -83,14 +81,14 @@
       if (old && old.querySelector('a[href^="mailto:"]')) old.remove();
       const links = document.createElement('p');
       links.className = 'contactLinks';
-      links.innerHTML = '<a href="mailto:shreyabhatt56@gmail.com">shreyabhatt56@gmail.com</a><a href="tel:' + phone + '">+91 63612 33293</a><a href="' + linkedin + '" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/shreyabhatt56-bioinformatician" target="_blank" rel="noopener noreferrer">GitHub</a><a href="' + whatsapp + '" target="_blank" rel="noopener noreferrer">WhatsApp</a>';
+      links.innerHTML = '<a href="mailto:shreyabhatt56@gmail.com">shreyabhatt56@gmail.com</a><a href="' + linkedin + '" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/shreyabhatt56-bioinformatician" target="_blank" rel="noopener noreferrer">GitHub</a>';
       info.appendChild(links);
     }
     const existing = contact.querySelector(':scope > a.btn');
     if (existing) existing.remove();
     const actions = document.createElement('div');
     actions.className = 'contactButtons';
-    actions.innerHTML = '<a class="btn" href="' + whatsapp + '" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a><a class="btn alt" href="mailto:shreyabhatt56@gmail.com?subject=Project%20Collaboration%20Enquiry">Send Email ↗</a>';
+    actions.innerHTML = '<a class="btn" href="mailto:shreyabhatt56@gmail.com?subject=Project%20Collaboration%20Enquiry">Send Email ↗</a>';
     contact.appendChild(actions);
   }
   // An honest feedback collection form. No invented testimonials, no fake review counter.
