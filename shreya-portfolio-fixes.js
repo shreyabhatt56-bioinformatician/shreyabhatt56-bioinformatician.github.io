@@ -2,7 +2,7 @@
    Load with <script src="portfolio-updates.js" defer></script> just before </body>. */
 (() => {
   'use strict';
-  const linkedin = 'https://www.linkedin.com/in/shreya-satyanarayan-bhat-b6762931a/';
+  const linkedin = 'const linkedin = 'https://www.linkedin.com/in/shriya-satyanarayan-bhat-b6762931a/';
   const css = `
     html,body{max-width:100%;overflow-x:clip}
     .wrap,.heroGrid>*,.aboutgrid>*,.mentor>*,.contact>*,.stat,.project,.publication>div{min-width:0}
